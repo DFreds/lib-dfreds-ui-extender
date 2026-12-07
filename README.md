@@ -35,6 +35,16 @@
     <b>Lib: DFreds UI Extender</b> is a FoundryVTT module library that adds easy ways to extend the base Foundry UI.
 </p>
 
+## Overview
+
+Lib: UI Extender lets a module register HUD buttons, scene controls, scene
+control tools, sidebar directories, and settings buttons. The module does not
+have to wrap core methods, and several modules can extend the same part of the
+interface without conflicting.
+
+This is a library. It does nothing on its own, so install it only if a module
+requires it.
+
 ## Features
 
 - Easily add new HUD controls to tokens, tiles, or drawings
@@ -43,6 +53,8 @@
 - Easily add new sidebar directories
 - Easily add a button to the Settings sidebar that opens your module's settings
 - Fully typed library included in repository for Typescript projects
+
+![A token HUD button added by DFreds Status Effects](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/developers/lib-ui-extender/img/hud-button.png)
 
 ## Getting Started
 
