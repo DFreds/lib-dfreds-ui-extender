@@ -81,7 +81,7 @@ export function mySampleModule(): void {
                         order: index,
                         onChange: (_event, active) => {
                             log(`onChange: active ${active}`);
-                            ui.notifications.info(`You clicked me! Active: ${active}`);
+                            ui.notifications.info(`You clicked me. Active: ${active}`);
                         },
                     },
                 });

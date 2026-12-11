@@ -1,7 +1,7 @@
 {
     "id": "lib-dfreds-ui-extender",
     "title": "Lib: DFreds UI Extender",
-    "description": "A FoundryVTT library that adds easy ways to extend the base Foundry UI.",
+    "description": "A Foundry VTT library for extending the core Foundry UI.",
     "version": "2.7.0",
     "compatibility": {
         "minimum": 14,
