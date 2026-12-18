@@ -1,0 +1,78 @@
+{
+    "UiExtender": {
+        "RegistrationConfig": {
+            "Title": "Configuración de registros",
+            "Hud": "HUD",
+            "SceneControls": "Controles de escena",
+            "SceneControlTools": "Herramientas de controles de escena",
+            "Directories": "Directorios",
+            "SettingsButtons": "Botones de configuración",
+            "HudButton": {
+                "ModuleIdLabel": "ID del módulo",
+                "HudTypeLabel": "Tipo de HUD",
+                "TooltipLabel": "Descripción emergente",
+                "ActionLabel": "Acción",
+                "IconLabel": "Icono",
+                "LocationLabel": "Ubicación",
+                "PredicateLabel": "Tiene predicado",
+                "HandlersLabel": "Manejadores de eventos",
+                "NoHudButtons": "No hay botones de HUD registrados para {moduleId}"
+            },
+            "SceneControl": {
+                "ModuleIdLabel": "ID del módulo",
+                "NameLabel": "Nombre del control",
+                "TitleLabel": "Título",
+                "IconLabel": "Icono",
+                "LayerLabel": "Capa",
+                "OrderLabel": "Orden",
+                "BeforeLabel": "Antes de",
+                "AfterLabel": "Después de",
+                "GmOnlyLabel": "Solo para GM",
+                "PredicateLabel": "Tiene predicado",
+                "ToolsLabel": "Herramientas",
+                "NoSceneControls": "No hay controles de escena registrados para {moduleId}"
+            },
+            "SceneControlTool": {
+                "ModuleIdLabel": "ID del módulo",
+                "NameLabel": "Nombre del control",
+                "PredicateLabel": "Tiene predicado",
+                "ToolLabel": "Nombre de la herramienta",
+                "ToolOrderLabel": "Orden de la herramienta",
+                "ToolTitleLabel": "Título de la herramienta",
+                "ToolIconLabel": "Icono de la herramienta",
+                "ToolPropertiesLabel": "Propiedades de la herramienta",
+                "ToolclipLabel": "Encabezado del toolclip",
+                "ToolVisible": "visible",
+                "ToolHidden": "oculta",
+                "NoSceneControlTools": "No hay herramientas de controles de escena registradas para {moduleId}"
+            },
+            "Directory": {
+                "ModuleIdLabel": "ID del módulo",
+                "IdLabel": "ID del directorio",
+                "TooltipLabel": "Descripción emergente",
+                "IconLabel": "Icono",
+                "DocumentNameLabel": "Nombre del documento",
+                "OrderLabel": "Orden",
+                "ApplicationClassLabel": "Clase de aplicación",
+                "NoDirectories": "No hay directorios registrados para {moduleId}"
+            },
+            "SettingsButton": {
+                "ModuleIdLabel": "ID del módulo",
+                "NameLabel": "Nombre del botón",
+                "IconLabel": "Icono",
+                "GmOnlyLabel": "Solo para GM",
+                "ApplicationClassLabel": "Clase de aplicación",
+                "NoSettingsButtons": "No hay botones de configuración registrados para {moduleId}"
+            }
+        },
+        "ModuleSettings": {
+            "Header": "Configuración de módulos"
+        },
+        "Settings": {
+            "RegistrationConfig": {
+                "Name": "Registros",
+                "Hint": "Muestra los detalles de los componentes de interfaz registrados"
+            }
+        }
+    }
+}
